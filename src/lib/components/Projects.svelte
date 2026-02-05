@@ -16,19 +16,10 @@
         <div class="project-card">
         <div class="project-image">
           <div class="project-badge sale">Venta</div>
-          <svg viewBox="0 0 400 280" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <rect fill="#e9ecef" width="400" height="280"/>
-            <rect x="50" y="120" width="300" height="120" fill="#1a3a52"/>
-            <path d="M50 120 L200 60 L350 120" fill="#2d5973"/>
-            <rect x="100" y="180" width="50" height="60" fill="#c9a55c"/>
-            <rect x="200" y="150" width="60" height="30" fill="#6c757d"/>
-            <rect x="280" y="150" width="60" height="30" fill="#6c757d"/>
-            <rect x="80" y="80" width="240" height="15" fill="#495057" opacity="0.3"/>
-            <circle cx="320" cy="100" r="25" fill="#c9a55c" opacity="0.5"/>
-          </svg>
+          <img src="/santa_rosa.png" alt="Proyecto Santa Rosa" />
         </div>
         <div class="project-content">
-          <h3>Villa Moderna Residencial</h3>
+          <h3>Santa Rosa</h3>
           <p class="project-location">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
@@ -58,92 +49,6 @@
             </span>
           </div>
         </div>
-      </ScrollReveal>
-      
-      <ScrollReveal delay={200}>
-        <div class="project-card">
-          <div class="project-image">
-            <div class="project-badge sale">Venta</div>
-          <svg viewBox="0 0 400 280" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <rect fill="#e9ecef" width="400" height="280"/>
-            <rect x="80" y="50" width="240" height="200" fill="#2d5973"/>
-            <g opacity="0.8">
-              <rect x="100" y="80" width="50" height="50" fill="#1a3a52"/>
-              <rect x="170" y="80" width="50" height="50" fill="#1a3a52"/>
-              <rect x="240" y="80" width="50" height="50" fill="#1a3a52"/>
-              <rect x="100" y="150" width="50" height="50" fill="#1a3a52"/>
-              <rect x="170" y="150" width="50" height="50" fill="#1a3a52"/>
-              <rect x="240" y="150" width="50" height="50" fill="#1a3a52"/>
-            </g>
-            <rect x="130" y="190" width="40" height="60" fill="#c9a55c"/>
-          </svg>
-        </div>
-        <div class="project-content">
-          <h3>Departamento de Lujo</h3>
-          <p class="project-location">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
-              <circle cx="12" cy="10" r="3"/>
-            </svg>
-            Cajamarca, Perú
-          </p>
-          <div class="project-price">$180,000</div>
-          <div class="project-features">
-            <span>
-              <svg viewBox="0 0 24 24" fill="currentColor">
-                <path d="M7 13c1.66 0 3-1.34 3-3S8.66 7 7 7s-3 1.34-3 3 1.34 3 3 3zm12-6h-6v7H3V6H1v15h2v-3h18v3h2v-9c0-2.21-1.79-4-4-4z"/>
-              </svg>
-              3
-            </span>
-            <span>
-              <svg viewBox="0 0 24 24" fill="currentColor">
-                <path d="M21 10H7V7c0-1.1.9-2 2-2s2 .9 2 2h2c0-2.21-1.79-4-4-4S5 4.79 5 7v3H3v11h18V10zm-2 9H5v-7h14v7z"/>
-              </svg>
-              2
-            </span>
-            <span>
-              <svg viewBox="0 0 24 24" fill="currentColor">
-                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
-              </svg>
-              150 m²
-            </span>
-          </div>
-        </div>
-      </ScrollReveal>
-      
-      <ScrollReveal delay={300}>
-        <div class="project-card">
-          <div class="project-image">
-            <div class="project-badge available">Disponible</div>
-          <svg viewBox="0 0 400 280" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <rect fill="#e9ecef" width="400" height="280"/>
-            <rect x="50" y="100" width="300" height="120" fill="#6c757d" opacity="0.3"/>
-            <path d="M50 150 Q 100 120, 150 150 T 250 150 T 350 150" stroke="#1a3a52" stroke-width="3" fill="none"/>
-            <circle cx="80" cy="180" r="15" fill="#2d5973"/>
-            <circle cx="180" cy="160" r="20" fill="#c9a55c" opacity="0.6"/>
-            <circle cx="280" cy="190" r="12" fill="#2d5973"/>
-            <rect x="100" y="220" width="200" height="5" fill="#495057"/>
-            <text x="200" y="140" text-anchor="middle" fill="#1a3a52" font-size="18" font-weight="600">Terreno Premium</text>
-          </svg>
-        </div>
-        <div class="project-content">
-          <h3>Terreno Premium Urbanizable</h3>
-          <p class="project-location">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
-              <circle cx="12" cy="10" r="3"/>
-            </svg>
-            Cajamarca, Perú
-          </p>
-          <div class="project-price">$95,000</div>
-          <div class="project-features">
-            <span>
-              <svg viewBox="0 0 24 24" fill="currentColor">
-                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
-              </svg>
-              500 m²
-            </span>
-          </div>
         </div>
       </ScrollReveal>
     </div>

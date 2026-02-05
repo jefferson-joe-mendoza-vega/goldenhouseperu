@@ -35,7 +35,7 @@
     align-items: center;
     justify-content: center;
     background-image: 
-      linear-gradient(135deg, rgba(26, 58, 82, 0.85) 0%, rgba(45, 89, 115, 0.75) 100%),
+      linear-gradient(135deg, rgba(26, 58, 82, 0.5) 0%, rgba(45, 89, 115, 0.4) 100%),
       url('/fondo.png');
     background-size: cover;
     background-position: center;
